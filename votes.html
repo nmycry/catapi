@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gatos 🐱 – Votar</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-page="votes">
+  <header class="topbar">
+    <h1>gatos 🐱</h1>
+    <nav>
+      <a href="index.html">Galeria</a>
+      <a href="favorites.html">Favoritos</a>
+      <a href="votes.html" class="active">Votar</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <button id="btnNewCat">Novo gatinho</button>
+    </section>
+    <section id="voteArea" class="vote-area">
+      <img id="voteImage" alt="Gatinho para votar" />
+      <div class="vote-actions">
+        <button id="btnDown">👎</button>
+        <button id="btnUp">👍</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Votos recentes</h2>
+      <table id="votesTable">
+        <thead><tr><th>ID</th><th>Imagem</th><th>Voto</th><th>Data</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Imagens e dados por <a target="_blank" href="https://thecatapi.com/thanks">TheCatAPI</a>.</small>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

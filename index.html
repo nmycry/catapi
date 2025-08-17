@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gatos 🐱 – Galeria</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-page="index">
+  <header class="topbar">
+    <h1>Catásio 🐱</h1>
+    <nav>
+      <a href="index.html" class="active">Galeria</a>
+      <a href="favorites.html">Favoritos</a>
+      <a href="votes.html">Votar</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <label for="breedSelect">Filtrar por raça:</label>
+      <select id="breedSelect">
+        <option value="">Todas</option>
+      </select>
+      <button id="btnReload">Carregar gatinhos</button>
+    </section>
+
+    <section id="gallery" class="grid"></section>
+  </main>
+
+  <footer class="footer">
+    <small>Imagens e dados por <a target="_blank" href="https://thecatapi.com/thanks">TheCatAPI</a>.</small>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
